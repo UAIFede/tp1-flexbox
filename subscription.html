@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suscripción - Fifito Noticias</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-top">
+            <span class="header-date">Martes, 16 de Junio de 2026</span>
+            <h1 class="brand-name">FIFITO<span>NOTICIAS</span></h1>
+        </div>
+
+        <div class="burger-menu-container">
+            <div class="burger-menu">&#9776; Menú</div>
+        </div>
+
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="#" class="nav-link">Ciudad</a></li>
+                <li><a href="#" class="nav-link">Política</a></li>
+                <li><a href="#" class="nav-link">Economía</a></li>
+                <li><a href="#" class="nav-link">Sociedad</a></li>
+                <li><a href="#" class="nav-link">Deportes</a></li>
+                <li><a href="subscription.html" class="nav-link active">Suscribite</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="portal-container subscription-container">
+
+        <section class="subscription-section">
+            <h2 id="subscription-title" class="subscription-title">HOLA</h2>
+            <p class="subscription-subtitle">Suscribite para recibir las noticias más importantes de la ciudad directamente en tu correo.</p>
+
+            <form id="subscription-form" class="subscription-form" novalidate>
+
+                <div class="form-field">
+                    <label for="fullname">Nombre completo</label>
+                    <input type="text" id="fullname" name="fullname" autocomplete="name">
+                    <span class="error-message" id="error-fullname"></span>
+                </div>
+
+                <div class="form-field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" autocomplete="email">
+                    <span class="error-message" id="error-email"></span>
+                </div>
+
+                <div class="form-field">
+                    <label for="password">Contraseña</label>
+                    <input type="password" id="password" name="password" autocomplete="new-password">
+                    <span class="error-message" id="error-password"></span>
+                </div>
+
+                <div class="form-field">
+                    <label for="password2">Repetir Contraseña</label>
+                    <input type="password" id="password2" name="password2" autocomplete="new-password">
+                    <span class="error-message" id="error-password2"></span>
+                </div>
+
+                <div class="form-field">
+                    <label for="age">Edad</label>
+                    <input type="number" id="age" name="age">
+                    <span class="error-message" id="error-age"></span>
+                </div>
+
+                <div class="form-field">
+                    <label for="phone">Teléfono</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel">
+                    <span class="error-message" id="error-phone"></span>
+                </div>
+
+                <div class="form-field">
+                    <label for="address">Dirección</label>
+                    <input type="text" id="address" name="address" autocomplete="street-address">
+                    <span class="error-message" id="error-address"></span>
+                </div>
+
+                <div class="form-field">
+                    <label for="city">Ciudad</label>
+                    <input type="text" id="city" name="city" autocomplete="address-level2">
+                    <span class="error-message" id="error-city"></span>
+                </div>
+
+                <div class="form-field">
+                    <label for="zip">Código Postal</label>
+                    <input type="text" id="zip" name="zip" autocomplete="postal-code">
+                    <span class="error-message" id="error-zip"></span>
+                </div>
+
+                <div class="form-field">
+                    <label for="dni">DNI</label>
+                    <input type="text" id="dni" name="dni" inputmode="numeric">
+                    <span class="error-message" id="error-dni"></span>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-submit">Enviar</button>
+                </div>
+
+            </form>
+        </section>
+
+    </main>
+
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-box">
+            <h3 id="modal-title">Resultado</h3>
+            <div id="modal-content"></div>
+            <button type="button" class="btn-modal-close" id="modal-close">Cerrar</button>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-inner">
+            <p class="footer-brand">FIFITO<span>NOTICIAS</span></p>
+            <p class="footer-copy">&copy; 2026. Todos los derechos reservados. Desarrollo para Trabajo Práctico N.º 1 Flexbox — UAI.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/subscription.js" defer></script>
+</body>
+</html>
